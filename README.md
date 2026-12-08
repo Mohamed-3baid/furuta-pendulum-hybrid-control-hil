@@ -7,7 +7,7 @@
 
 > **Executive Summary:** End-to-end modelling, hybrid control design, and **Hardware-in-the-Loop (HIL)** implementation of an underactuated, open-loop unstable **Furuta (Rotary Inverted) Pendulum** running on an **Arduino** hardware target via MATLAB/Simulink. The system integrates an energy-based **Swing-Up** controller with full-state and classical stabilizing controllers (**LQR, Pole Placement, PID, and PID+PD**) managed by a **MATLAB Stateflow** supervisory state machine, synchronized in real time with a **3D Digital Twin & Telemetry Dashboard**.
 
-<!-- ![Furuta Pendulum HIL Dashboard](media/dashboard_hil.png) -->
+[Furuta Pendulum HIL Dashboard](CAD_Assembly.png)
 
 ---
 
